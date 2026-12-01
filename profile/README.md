@@ -12,7 +12,9 @@ Everyone is welcome to contribute.
 
 Interested in joining or working with us? [Fill out our interest form](https://forms.gle/t7t3L5ifyQiFBBD9A).
 
-![Claremont Computer Network](/images/ClaremontComputerNetworkOranges.png)
+<p align="center">
+  <img src="/images/ClaremontComputerNetworkOranges.png" alt="Claremont Computer Network" />
+</p>
 
 ## Organization Stats
 
