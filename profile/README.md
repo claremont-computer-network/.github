@@ -32,6 +32,14 @@ Interested in joining or working with us? [Fill out our interest form](https://f
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=claremont-computer-network&theme=algolia" alt="Most Commit Language" />
 </p>
 
+## Sponsor
+
+Support open-source software and infrastructure for the Claremont Colleges community:
+
+* [Sponsor on GitHub](https://github.com/sponsors/claremont-computer-network) – sponsor `@claremont-computer-network` directly on GitHub Sponsors
+* [Donate via Stripe](https://donate.stripe.com/9AQ6skeU5e8t6as6oo) – credit card, Apple Pay, or Google Pay
+* [Support on Venmo](https://account.venmo.com/u/claremontcomputernet) – `@claremontcomputernet`
+
 ## All Claremont Computer Network GitHub organizations
 
 * [claremont-computer-network](https://github.com/claremont-computer-network) – our primary GitHub organization
