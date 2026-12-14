@@ -18,14 +18,14 @@ Interested in joining or working with us? [Fill out our interest form](https://f
 
 ## Organization Stats
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
     <img src="https://github-readme-stats.vercel.app/api?username=claremont-computer-network&show_icons=true&theme=radical" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/anuraghazra/github-readme-stats">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=claremont-computer-network&layout=compact&theme=radical" alt="Top Languages" />
   </a>
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=claremont-computer-network&theme=algolia" alt="Profile Details" />
